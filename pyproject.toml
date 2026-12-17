@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codebase-explainer"
+version = "0.1.0"
+description = "Generate a verified, self-contained HTML guide to an unfamiliar codebase."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "tree-sitter>=0.25,<0.26",
+  "tree-sitter-javascript>=0.23,<0.26",
+  "tree-sitter-typescript>=0.23,<0.24",
+  "tree-sitter-go>=0.23,<0.26",
+  "tree-sitter-rust>=0.23,<0.25",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.2,<9"]
+
+[project.scripts]
+codebase-explainer = "codebase_explainer.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/codebase_explainer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

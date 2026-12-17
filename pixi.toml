@@ -1,0 +1,25 @@
+[workspace]
+name = "codebase-explainer"
+version = "0.1.0"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
+# The conda→PyPI mapping index is not reachable from every network; the
+# environment does not need cross-ecosystem mapping to solve.
+conda-pypi-map = false
+
+[dependencies]
+python = "3.12.*"
+pip = "*"
+
+[pypi-dependencies]
+codebase-explainer = { path = ".", editable = true }
+tree-sitter = ">=0.25,<0.26"
+tree-sitter-javascript = ">=0.23,<0.26"
+tree-sitter-typescript = ">=0.23,<0.24"
+tree-sitter-go = ">=0.23,<0.26"
+tree-sitter-rust = ">=0.23,<0.25"
+pytest = ">=8.2,<9"
+
+[tasks]
+explain = "python -m codebase_explainer"
+test = "pytest -q"

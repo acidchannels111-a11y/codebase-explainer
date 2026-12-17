@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.pixi/
+.venv/
+.codebase-explainer/
+*.egg-info/
+build/
+dist/
+.DS_Store

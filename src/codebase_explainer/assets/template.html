@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>__TITLE__</title>
+<meta name="description" content="A verified, self-contained field guide to this repository: architecture, reading order, runbook and extension points.">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('cbx-theme');
+    var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+  } catch (e) {}
+})();
+</script>
+<style>
+__CSS__
+</style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="Codebase Explainer, back to top">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-text"><span class="brand-name">Codebase Explainer</span><span class="brand-repo">__REPO_NAME__</span></span>
+    </a>
+
+    <div class="search-wrap" role="search">
+      <svg class="search-icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <input id="search" type="search" placeholder="Search files, modules, terms…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list" aria-label="Search all summaries">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
+    </div>
+
+    <div class="topbar-actions">
+      <details class="toc">
+        <summary class="toc-summary">Contents</summary>
+        <nav class="toc-panel" aria-label="Sections">
+          <a href="#overview">Overview</a>
+          <a href="#map">Architecture map</a>
+          <a href="#start-here">Start here</a>
+          <a href="#glossary">Glossary</a>
+          <a href="#runbook">Run, build, test</a>
+          <a href="#data-flow">Data flow</a>
+          <a href="#extend">Extension points</a>
+          <a href="#files">File index</a>
+          <a href="#method">Method</a>
+        </nav>
+      </details>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" title="Toggle light and dark theme">
+        <svg class="icon-sun" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 1.8v2.1M10 16.1v2.1M1.8 10h2.1M16.1 10h2.1M4.2 4.2l1.5 1.5M14.3 14.3l1.5 1.5M15.8 4.2l-1.5 1.5M5.7 14.3l-1.5 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="section-nav" aria-label="Primary sections">
+    <a href="#overview">Overview</a>
+    <a href="#map">Map</a>
+    <a href="#start-here">Start here</a>
+    <a href="#glossary">Glossary</a>
+    <a href="#runbook">Runbook</a>
+    <a href="#data-flow">Data flow</a>
+    <a href="#extend">Add X</a>
+    <a href="#files">Files</a>
+    <a href="#method">Method</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+__CONTENT__
+<noscript>
+  <div class="noscript-note">The architecture map, search box and citation previews need JavaScript. All written guidance, commands, citations and the text version of every module summary are in the page without it.</div>
+</noscript>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">Codebase Explainer</p>
+      <p class="footer-note">One self-contained HTML file. No network requests, no external fonts, no tracking. Generated from the repository at the commit that was checked out.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#overview">Back to overview</a>
+      <a href="#method">Method &amp; coverage</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="cite-dialog" class="cite-dialog" aria-labelledby="cite-title">
+  <div class="cite-head">
+    <div>
+      <p class="cite-kicker">Source lines</p>
+      <h2 id="cite-title"></h2>
+    </div>
+    <button type="button" class="icon-btn" id="cite-close" aria-label="Close source preview">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <p class="cite-context" id="cite-context"></p>
+  <pre class="cite-code" tabindex="0"><code id="cite-code"></code></pre>
+</dialog>
+
+<script id="report-data" type="application/json">__DATA_JSON__</script>
+<script>
+__JS__
+</script>
+</body>
+</html>
